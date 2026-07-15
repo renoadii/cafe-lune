@@ -54,7 +54,7 @@ Gambar yang diunggah disimpan di `public/image/uploads/`. Semua data (menu, pesa
 
 ---
 
-## 4. Membagikan link ke orang lain lewat internet
+## 5. Membagikan link ke orang lain lewat internet
 
 Cara ini memakai **Cloudflare Tunnel** (gratis, tanpa perlu daftar akun) untuk membuat link sementara dari `localhost` Anda agar bisa dibuka siapa pun lewat internet. Pastikan server (`npm start`) sedang berjalan di terminal lain sebelum melakukan ini.
 
@@ -86,7 +86,7 @@ Bagikan link itu ke siapa saja — mereka bisa membuka website Anda, memesan men
 
 ---
 
-## 7. Struktur folder
+## 6. Struktur folder
 
 ```
 cafe-lune-server/
