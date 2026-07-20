@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "category": "signature",
+    "name": "Moonlight Latte",
+    "description": "Espresso lembut dengan susu creamy dan sentuhan vanilla yang menenangkan.",
+    "price": 38000,
+    "img": "/image/uploads/1784096216385-65999719b35f.png"
+  },
+  {
+    "id": 2,
+    "category": "signature",
+    "name": "Lune Caramel Coffee",
+    "description": "Perpaduan kopi premium dan karamel manis yang kaya rasa.",
+    "price": 40000,
+    "img": "/image/uploads/1784096235821-6a7101c502e5.png"
+  },
+  {
+    "id": 3,
+    "category": "signature",
+    "name": "Eclipse Mocha",
+    "description": "Kombinasi espresso dan cokelat premium dengan cita rasa yang seimbang.",
+    "price": 40000,
+    "img": "/image/uploads/1784096270117-e7758375c191.png"
+  },
+  {
+    "id": 4,
+    "category": "signature",
+    "name": "Midnight Matcha",
+    "description": "Matcha Jepang berkualitas tinggi dengan tekstur lembut dan aroma khas.",
+    "price": 36000,
+    "img": "/image/uploads/1784096282683-c4b87f041dc0.png"
+  },
+  {
+    "id": 5,
+    "category": "signature",
+    "name": "Lunar Chocolate",
+    "description": "Minuman cokelat yang kaya dan memanjakan setiap tegukan.",
+    "price": 35000,
+    "img": "/image/uploads/1784096300576-17521aa7c71a.png"
+  },
+  {
+    "id": 6,
+    "category": "bundling",
+    "name": "Moon Croissant Set",
+    "description": "Croissant mentega hangat yang disajikan bersama minuman pilihan.",
+    "price": 58000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 7,
+    "category": "bundling",
+    "name": "Lune Morning Set",
+    "description": "Moonlight Latte + Butter Croissant. Paket sarapan favorit dengan harga lebih hemat.",
+    "price": 59000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 8,
+    "category": "bundling",
+    "name": "Caramel Delight Set",
+    "description": "Lune Caramel Coffee + Chocolate Croissant. Perpaduan kopi karamel dan pastry cokelat.",
+    "price": 64000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 9,
+    "category": "bundling",
+    "name": "Eclipse Sweet Set",
+    "description": "Eclipse Mocha + Moon Cheese Tart. Kombinasi manis dan creamy khas Café Lune.",
+    "price": 69000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 10,
+    "category": "bundling",
+    "name": "Matcha Serenity Set",
+    "description": "Matcha Latte + Mini Apple Pie. Pilihan sempurna untuk pencinta rasa lembut dan segar.",
+    "price": 62000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 11,
+    "category": "bundling",
+    "name": "Tea Time Set",
+    "description": "Peach Tea + Danish Strawberry. Teman santai yang ringan dan menyegarkan.",
+    "price": 58000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 12,
+    "category": "bundling",
+    "name": "Midnight Lovers Set",
+    "description": "Lunar Chocolate + Pain au Chocolat. Paket spesial untuk para pecinta cokelat.",
+    "price": 61000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 13,
+    "category": "bundling",
+    "name": "Signature Lune Set",
+    "description": "Moonlight Latte + Eclipse Mocha + Almond Croissant. Paket signature Café Lune untuk dinikmati bersama.",
+    "price": 99000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 14,
+    "category": "coffee",
+    "name": "Espresso",
+    "description": "Kopi murni dengan rasa kuat dan aroma yang intens.",
+    "price": 22000,
+    "img": "/image/uploads/1784093151005-9909df78d816.png"
+  },
+  {
+    "id": 15,
+    "category": "coffee",
+    "name": "Americano",
+    "description": "Espresso dengan tambahan air panas yang ringan dan berkarakter.",
+    "price": 25000,
+    "img": "/image/uploads/1784093166032-462eea1efe83.png"
+  },
+  {
+    "id": 16,
+    "category": "coffee",
+    "name": "Cappuccino",
+    "description": "Perpaduan espresso, susu, dan foam yang lembut dan seimbang.",
+    "price": 32000,
+    "img": "/image/uploads/1784093194709-412d8d3eddd3.png"
+  },
+  {
+    "id": 17,
+    "category": "coffee",
+    "name": "Cafe Latte",
+    "description": "Espresso dengan susu steamed yang creamy dan halus.",
+    "price": 34000,
+    "img": "/image/uploads/1784096861981-97bfb2af719a.png"
+  },
+  {
+    "id": 18,
+    "category": "coffee",
+    "name": "Caramel Latte",
+    "description": "Latte manis dengan sentuhan karamel yang lembut dan kaya rasa.",
+    "price": 38000,
+    "img": "/image/uploads/1784096874899-f6f4c14f77b4.png"
+  },
+  {
+    "id": 19,
+    "category": "coffee",
+    "name": "Vanilla Latte",
+    "description": "Latte klasik dengan aroma vanilla yang harum dan elegan.",
+    "price": 38000,
+    "img": "/image/uploads/1784096893815-c9be8b50c008.png"
+  },
+  {
+    "id": 20,
+    "category": "coffee",
+    "name": "Mocha",
+    "description": "Espresso berpadu cokelat premium dengan rasa manis yang kaya.",
+    "price": 40000,
+    "img": "/image/uploads/1784096910263-3481a4abf257.png"
+  },
+  {
+    "id": 21,
+    "category": "coffee",
+    "name": "Hazelnut Latte",
+    "description": "Latte creamy dengan aroma kacang hazelnut yang khas.",
+    "price": 39000,
+    "img": "/image/uploads/1784096921697-606d59d2467c.png"
+  },
+  {
+    "id": 22,
+    "category": "nonCoffee",
+    "name": "Matcha Latte",
+    "description": "Minuman matcha premium dengan rasa lembut dan menyegarkan.",
+    "price": 38000,
+    "img": "/image/uploads/1784097235883-2c89d4b84300.png"
+  },
+  {
+    "id": 23,
+    "category": "nonCoffee",
+    "name": "Chocolate Latte",
+    "description": "Cokelat creamy dengan tekstur lembut dan kaya rasa.",
+    "price": 36000,
+    "img": "/image/uploads/1784097247576-e9ece6e5a24e.png"
+  },
+  {
+    "id": 24,
+    "category": "nonCoffee",
+    "name": "Red Velvet Latte",
+    "description": "Minuman manis dengan rasa red velvet yang unik dan elegan.",
+    "price": 39000,
+    "img": "/image/uploads/1784097266051-015b4f2e219f.png"
+  },
+  {
+    "id": 26,
+    "category": "nonCoffee",
+    "name": "Thai Tea",
+    "description": "Teh Thailand autentik dengan rasa manis dan creamy.",
+    "price": 32000,
+    "img": "/image/uploads/1784097282370-c2bbc7fc1c37.png"
+  },
+  {
+    "id": 27,
+    "category": "nonCoffee",
+    "name": "Lemon Tea",
+    "description": "Teh segar dengan perpaduan rasa lemon yang menyegarkan.",
+    "price": 28000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 28,
+    "category": "nonCoffee",
+    "name": "Lychee Tea",
+    "description": "Teh buah leci yang ringan, manis, dan harum.",
+    "price": 32000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 29,
+    "category": "nonCoffee",
+    "name": "Peach Tea",
+    "description": "Teh buah persik dengan rasa manis dan aroma segar.",
+    "price": 32000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 30,
+    "category": "nonCoffee",
+    "name": "Fresh Milk Brown Sugar",
+    "description": "Susu segar dengan sirup brown sugar yang kaya rasa.",
+    "price": 35000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 31,
+    "category": "nonCoffee",
+    "name": "Mineral Water",
+    "description": "Air mineral segar untuk menemani setiap hidangan.",
+    "price": 10000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 32,
+    "category": "pastry",
+    "name": "Butter Croissant",
+    "description": "Croissant renyah dengan lapisan mentega yang harum dan lembut.",
+    "price": 28000,
+    "img": "/image/butter croissant.jpeg"
+  },
+  {
+    "id": 33,
+    "category": "pastry",
+    "name": "Chocolate Croissant",
+    "description": "Croissant lembut dengan isian cokelat premium yang melimpah.",
+    "price": 32000,
+    "img": "/image/chocolate croissant.jpeg"
+  },
+  {
+    "id": 34,
+    "category": "pastry",
+    "name": "Almond Croissant",
+    "description": "Croissant dengan topping almond yang gurih dan renyah.",
+    "price": 35000,
+    "img": "/image/almond croissant.jpeg"
+  },
+  {
+    "id": 35,
+    "category": "pastry",
+    "name": "Pain au Chocolat",
+    "description": "Pastry klasik Prancis dengan isian cokelat yang kaya rasa.",
+    "price": 34000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 36,
+    "category": "pastry",
+    "name": "Cinnamon Roll",
+    "description": "Roti gulung kayu manis dengan aroma hangat dan manis.",
+    "price": 30000,
+    "img": "/image/cinnamon roll.jpg"
+  },
+  {
+    "id": 37,
+    "category": "pastry",
+    "name": "Danish Strawberry",
+    "description": "Danish pastry dengan topping stroberi segar yang manis.",
+    "price": 33000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 38,
+    "category": "pastry",
+    "name": "Danish Blueberry",
+    "description": "Danish pastry dengan rasa blueberry yang manis dan segar.",
+    "price": 33000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 39,
+    "category": "pastry",
+    "name": "Cheese Puff",
+    "description": "Pastry ringan dengan isian keju yang gurih dan creamy.",
+    "price": 27000,
+    "img": "/image/bread-highlight.jpg"
+  },
+  {
+    "id": 40,
+    "category": "pastry",
+    "name": "Mini Apple Pie",
+    "description": "Pie apel mini dengan perpaduan rasa manis dan rempah.",
+    "price": 32000,
+    "img": "/image/mini apple pie.jpg"
+  },
+  {
+    "id": 41,
+    "category": "pastry",
+    "name": "Moon Cheese Tart",
+    "description": "Tart keju khas Café Lune dengan tekstur lembut dan creamy.",
+    "price": 38000,
+    "img": "/image/bread-highlight.jpg"
+  }
+]

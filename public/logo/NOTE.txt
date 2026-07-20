@@ -1,0 +1,11 @@
+Salin semua file dari folder "logo" pada website Anda yang asli ke folder ini.
+
+Contoh file yang dibutuhkan (berdasarkan kode HTML Anda):
+- cafelunelogo2.png
+- checked.png
+- phone-call.png
+- whatsapp-line.png
+- mail.png
+- shop.png
+
+Setelah disalin, hapus file NOTE.txt ini (boleh dibiarkan juga, tidak akan mengganggu).

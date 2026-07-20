@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "customerName": "Rafi Ahmad",
+    "customerEmail": "rafiahmad1@gmail.com",
+    "customerAddress": "Cluster Georgia no 8, Kota Wisata",
+    "items": [
+      {
+        "name": "Moonlight Latte",
+        "type": "Ice",
+        "quantity": 1,
+        "price": 38000
+      },
+      {
+        "name": "Almond Croissant",
+        "type": "",
+        "quantity": 1,
+        "price": 35000
+      },
+      {
+        "name": "Cinnamon Roll",
+        "type": "",
+        "quantity": 1,
+        "price": 30000
+      }
+    ],
+    "total": 103000,
+    "status": "Baru",
+    "createdAt": "2026-07-15T07:15:24.142Z"
+  },
+  {
+    "id": 2,
+    "customerName": "Reno adi",
+    "customerEmail": "renoadi@gmail.com",
+    "customerAddress": "Cluster Georgia No. 13, Kotawisata",
+    "items": [
+      {
+        "name": "Cappuccino",
+        "type": "Ice",
+        "quantity": 1,
+        "price": 32000
+      },
+      {
+        "name": "Almond Croissant",
+        "type": "",
+        "quantity": 2,
+        "price": 35000
+      }
+    ],
+    "total": 102000,
+    "status": "Diproses",
+    "createdAt": "2026-07-15T08:29:17.196Z"
+  }
+]

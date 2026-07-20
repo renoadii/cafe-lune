@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Dika",
+    "email": "dikaaja1@gmail.com",
+    "subject": "Suggestion",
+    "message": "Saya menantikan cafe lune buka cabang di kota Bandung",
+    "createdAt": "2026-07-15T07:46:36.426Z"
+  },
+  {
+    "id": 2,
+    "name": "Reno",
+    "email": "renoadi@gmail.com",
+    "subject": "Impression",
+    "message": "KOPINYA ENAK BANGETT!!!",
+    "createdAt": "2026-07-15T08:33:25.898Z"
+  }
+]

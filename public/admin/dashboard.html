@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — Café Lune</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../admin.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <!-- ===================== SIDEBAR ===================== -->
+        <aside class="admin-sidebar">
+            <div class="sidebar-brand">Café <span>Lune</span></div>
+
+            <nav class="sidebar-nav">
+                <button class="sidebar-link active" data-view="menu">
+                    <span class="sidebar-icon">🍽</span> Menu
+                </button>
+                <button class="sidebar-link" data-view="orders">
+                    <span class="sidebar-icon">🧾</span> Log Pesanan
+                </button>
+                <button class="sidebar-link" data-view="messages">
+                    <span class="sidebar-icon">✉</span> Kolom Pesan
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="who" id="whoLabel"></span>
+                <button class="admin-btn outline small" id="logoutBtn">Keluar</button>
+            </div>
+        </aside>
+
+        <!-- ===================== KONTEN ===================== -->
+        <main class="admin-content">
+
+            <!-- ---------- VIEW: KELOLA MENU ---------- -->
+            <section class="admin-view active" id="viewMenu">
+
+                <h2 class="admin-section-title" id="menuFormTitle">Tambah Menu Baru</h2>
+                <p class="admin-section-sub">Menu yang ditambahkan di sini akan otomatis muncul di halaman Menu website.</p>
+
+                <div class="admin-card">
+                    <form id="menuForm" enctype="multipart/form-data">
+                        <input type="hidden" id="menuId">
+                        <input type="hidden" id="menuExistingImg">
+                        <div class="admin-form-grid">
+                            <div class="admin-field">
+                                <label for="menuName">Nama Menu</label>
+                                <input type="text" id="menuName" placeholder="Contoh: Hazelnut Latte" required>
+                            </div>
+                            <div class="admin-field">
+                                <label for="menuCategory">Kategori</label>
+                                <select id="menuCategory" required>
+                                    <option value="signature">Signature</option>
+                                    <option value="bundling">Bundling</option>
+                                    <option value="coffee">Coffee</option>
+                                    <option value="nonCoffee">Non Coffee</option>
+                                    <option value="pastry">Pastry</option>
+                                </select>
+                            </div>
+                            <div class="admin-field">
+                                <label for="menuPrice">Harga (Rp)</label>
+                                <input type="number" id="menuPrice" min="0" placeholder="35000" required>
+                            </div>
+                            <div class="admin-field full">
+                                <label for="menuDescription">Deskripsi</label>
+                                <textarea id="menuDescription" rows="2" placeholder="Deskripsi singkat menu"></textarea>
+                            </div>
+                            <div class="admin-field full">
+                                <label for="menuImageFile">Gambar Menu</label>
+                                <input type="file" id="menuImageFile" accept="image/png, image/jpeg, image/webp, image/gif">
+                                <p class="field-hint">Pilih gambar dari komputer Anda (JPG/PNG/WEBP/GIF, maksimal 5MB). Kosongkan saat edit jika tidak ingin mengganti gambar.</p>
+                                <img id="menuImagePreview" class="image-preview" style="display:none;" alt="Pratinjau gambar">
+                            </div>
+                        </div>
+
+                        <div class="admin-error" id="menuError"></div>
+
+                        <div class="admin-form-actions">
+                            <button type="submit" class="admin-btn" id="menuSubmitBtn">Simpan Menu</button>
+                            <button type="button" class="admin-btn outline" id="menuCancelEdit" style="display:none;">Batal Edit</button>
+                        </div>
+                    </form>
+                </div>
+
+                <h2 class="admin-section-title">Daftar Menu</h2>
+                <p class="admin-section-sub" id="menuCountLabel">Semua menu yang saat ini tampil di website.</p>
+
+                <div class="category-filter-bar" id="categoryFilterBar">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="signature">Signature</button>
+                    <button class="filter-chip" data-filter="bundling">Bundling</button>
+                    <button class="filter-chip" data-filter="coffee">Coffee</button>
+                    <button class="filter-chip" data-filter="nonCoffee">Non Coffee</button>
+                    <button class="filter-chip" data-filter="pastry">Pastry</button>
+                </div>
+
+                <div class="admin-card">
+                    <div class="menu-list" id="menuList">
+                        <p class="admin-empty">Memuat menu...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ---------- VIEW: LOG PESANAN ---------- -->
+            <section class="admin-view" id="viewOrders">
+                <h2 class="admin-section-title">Log Pesanan</h2>
+                <p class="admin-section-sub" id="orderCountLabel">Semua pesanan yang masuk dari halaman Menu.</p>
+
+                <div class="category-filter-bar" id="orderStatusFilterBar">
+                    <button class="filter-chip active" data-status-filter="all">Semua</button>
+                    <button class="filter-chip" data-status-filter="Baru">Baru</button>
+                    <button class="filter-chip" data-status-filter="Diproses">Diproses</button>
+                    <button class="filter-chip" data-status-filter="Siap Diambil/Dikirim">Siap Diambil/Dikirim</button>
+                    <button class="filter-chip" data-status-filter="Selesai">Selesai</button>
+                    <button class="filter-chip" data-status-filter="Dibatalkan">Dibatalkan</button>
+                </div>
+
+                <div class="admin-card">
+                    <div class="order-list" id="orderList">
+                        <p class="admin-empty">Memuat pesanan...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ---------- VIEW: KOLOM PESAN ---------- -->
+            <section class="admin-view" id="viewMessages">
+                <h2 class="admin-section-title">Kolom Pesan dari Pelanggan</h2>
+                <p class="admin-section-sub">Pesan yang dikirim lewat formulir di halaman Contact.</p>
+                <div class="admin-card">
+                    <div class="message-list" id="messageList">
+                        <p class="admin-empty">Memuat pesan...</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+Salin semua file gambar dari folder "image" pada website Anda yang asli ke folder ini.
+
+Contoh file yang dibutuhkan (berdasarkan kode HTML Anda):
+- bread-highlight.jpg
+- hero-img.jpg
+- heroImageDarkEdit2.png
+- iklan-img.jpg
+- galeri1.jpg, galeri2.jpg, galeri3.jpg, galeri4.jpg, galeri5.jpg
+- "Barista Latte Art Process.jpeg"
+
+Setelah disalin, hapus file NOTE.txt ini (boleh dibiarkan juga, tidak akan mengganggu).

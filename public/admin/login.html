@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login — Café Lune</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../admin.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-login-wrapper">
+        <form class="admin-login-card" id="loginForm">
+            <div class="admin-eyebrow">Café Lune</div>
+            <h1>Admin Login</h1>
+            <p class="admin-sub">Masuk untuk mengelola menu dan pesan dari pelanggan.</p>
+
+            <div class="admin-error" id="loginError"></div>
+
+            <div class="admin-field">
+                <label for="username">Username</label>
+                <input type="text" id="username" autocomplete="username" required>
+            </div>
+
+            <div class="admin-field">
+                <label for="password">Password</label>
+                <input type="password" id="password" autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="admin-btn">Masuk</button>
+        </form>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
